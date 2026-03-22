@@ -1,0 +1,10 @@
+.vscode/
+uring_echo
+*/.bash_history
+*/.bash_logout
+*/.bashrc
+*/.profile
+*/.sudo_as_admin_successful
+*/epoll_server
+*/io_uring_server
+*/test
